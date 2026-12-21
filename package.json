@@ -1,0 +1,16 @@
+{
+  "name": "target-bebeking",
+  "version": "1.0.0",
+  "description": "Kontrol eksekusi target 2027 Bebeking",
+  "scripts": {
+    "test": "node test/plan.test.mjs && node test/api.test.mjs",
+    "dev": "node dev-server.mjs"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@vercel/blob": "^2.9.0"
+  },
+  "private": true
+}
